@@ -1,0 +1,21 @@
+Open the File .package with your Beard Makeup in s3pe
+And You will find 3 files
+One of these files is the beard texture mask, it is an outline of your sim's beard, it highlights the beard in red
+Is it:
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d348784a-b682-4e3f-9b0a-0de082a64179" />
+
+Change de image for a Red dds image compatible with the sims 3
+- The red image is disponible for download in the release page, the archive is called content for cc creators and wiki
+
+in the final you replace the red vector image with RedSample DDS image
+you will have an image like this in the end
+
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/24665c37-bc01-417e-9091-90f23d6f5507" />
+
+save the file and put in your game.
+
+
+
+
